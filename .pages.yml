@@ -1,0 +1,66 @@
+media:
+  input: ressources
+  output: /Atelier-des-sciences-/ressources
+
+content:
+  - name: ressources
+    label: Ressources pédagogiques
+    type: collection
+    path: contenus/ressources
+    format: json
+    fields:
+      - name: title
+        label: Titre de la ressource
+        type: string
+        required: true
+      - name: niveau
+        label: Niveau
+        type: select
+        options:
+          values:
+            - Seconde
+            - Première
+            - Tous niveaux
+      - name: chapitre
+        label: Chapitre
+        type: string
+      - name: categorie
+        label: Type de ressource
+        type: select
+        options:
+          values:
+            - Cours
+            - Fiche de révision
+            - Fiche méthode
+            - Activité
+            - Correction
+            - Culture scientifique
+      - name: description
+        label: Description
+        type: text
+      - name: document
+        label: Document à télécharger
+        type: file
+      - name: body
+        label: Contenu pédagogique
+        type: rich-text
+      - name: publication
+        label: Date de publication
+        type: date
+
+  - name: annonces
+    label: Informations et actualités
+    type: collection
+    path: contenus/annonces
+    format: json
+    fields:
+      - name: title
+        label: Titre de l'annonce
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+      - name: body
+        label: Message
+        type: rich-text
