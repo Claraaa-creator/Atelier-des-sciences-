@@ -1,0 +1,20 @@
+{
+  "title": "Le vocabulaire des cellules ",
+  "niveau": "Seconde",
+  "chapitre": "L'organisme pluricellulaire ",
+  "visible": true,
+  "cartes": [
+    {
+      "recto": "Cellule spécialisée",
+      "verso": "Cellule dont la structure et le fonctionnement sont adaptés à une fonction particulière."
+    },
+    {
+      "recto": "Tissu",
+      "verso": "Ensemble organisé de cellules participant à une fonction commune."
+    },
+    {
+      "recto": "Matrice extracellulaire",
+      "verso": "Ensemble de molécules situées à l'extérieur des cellules, participant notamment à leur cohésion."
+    }
+  ]
+}
