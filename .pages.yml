@@ -69,9 +69,17 @@ content:
             - Activité
             - Correction
             - Culture scientifique
-      - name: description
-        label: Description
-        type: text
+        name: competence
+        label: Compétence scientifique
+        type: select
+        options:
+          values:
+            - Observer et identifier
+            - Expérimenter
+            - Traiter des données
+            - Raisonner et argumenter
+            - Communiquer
+            - Travailler en autonomie
       - name: document
         label: Document à télécharger
         type: file
