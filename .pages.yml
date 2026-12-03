@@ -1,6 +1,11 @@
+
 media:
   input: ressources
   output: /Atelier-des-sciences-/ressources
+
+settings:
+  content:
+    merge: true
 
 content:
   - name: ressources
@@ -23,7 +28,31 @@ content:
             - Tous niveaux
       - name: chapitre
         label: Chapitre
-        type: string
+        type: select
+        options:
+          values:
+            - Méthodologie
+            - L'organisme pluricellulaire
+            - Le métabolisme des cellules
+            - De la fécondation à la puberté
+            - Cerveau, plaisir et sexualité
+            - Hormones et procréation humaine
+            - Les échelles de la biodiversité
+            - La biodiversité au cours du temps
+            - Les forces évolutives
+            - Communication intraspécifique et sélection sexuelle
+            - Agents pathogènes et maladies vectorielles
+            - Microbiote humain et santé
+            - L'érosion, processus et conséquences
+            - Sédimentation et milieux de sédimentation
+            - Érosion et activité humaine
+            - Structure et fonctionnement des agrosystèmes
+            - Caractéristiques des sols et production de biomasse
+            - Vers une gestion durable des agrosystèmes
+            - Une structure complexe, la cellule vivante
+            - Les cristaux, des édifices ordonnés
+            - Entendre la musique
+            - La photosynthèse
       - name: categorie
         label: Type de ressource
         type: select
@@ -47,6 +76,166 @@ content:
       - name: publication
         label: Date de publication
         type: date
+      - name: visible
+        label: Afficher sur le site
+        type: boolean
+        default: true
+
+  - name: chapitres
+    label: Gestion des chapitres
+    type: collection
+    path: contenus/chapitres
+    format: json
+    fields:
+      - name: title
+        label: Titre du chapitre
+        type: string
+        required: true
+      - name: niveau
+        label: Niveau
+        type: select
+        options:
+          values:
+            - Seconde
+            - Première
+      - name: theme
+        label: Thème
+        type: string
+      - name: ordre
+        label: Ordre du chapitre
+        type: number
+      - name: statut
+        label: Avancement du chapitre
+        type: select
+        options:
+          values:
+            - À venir
+            - En cours
+            - Terminé
+        default: À venir
+      - name: problematique
+        label: Problématique
+        type: text
+      - name: objectifs
+        label: Objectifs d'apprentissage
+        type: string
+        list: true
+      - name: notions
+        label: Notions essentielles
+        type: string
+        list: true
+      - name: illustration
+        label: Illustration du chapitre
+        type: image
+      - name: introduction
+        label: Introduction
+        type: rich-text
+
+  - name: qcm
+    label: QCM interactifs
+    type: collection
+    path: contenus/qcm
+    format: json
+    fields:
+      - name: title
+        label: Titre du QCM
+        type: string
+        required: true
+      - name: niveau
+        label: Niveau
+        type: select
+        options:
+          values:
+            - Seconde
+            - Première
+      - name: chapitre
+        label: Chapitre associé
+        type: string
+      - name: visible
+        label: Afficher sur le site
+        type: boolean
+        default: false
+      - name: questions
+        label: Questions du QCM
+        type: object
+        list: true
+        fields:
+          - name: enonce
+            label: Énoncé de la question
+            type: text
+            required: true
+          - name: illustration
+            label: Illustration facultative
+            type: image
+          - name: reponse_a
+            label: Proposition A
+            type: string
+            required: true
+          - name: reponse_b
+            label: Proposition B
+            type: string
+            required: true
+          - name: reponse_c
+            label: Proposition C
+            type: string
+            required: true
+          - name: reponse_d
+            label: Proposition D
+            type: string
+          - name: correction
+            label: Bonne réponse
+            type: select
+            required: true
+            options:
+              values:
+                - A
+                - B
+                - C
+                - D
+          - name: explication
+            label: Explication scientifique
+            type: text
+
+  - name: flashcards
+    label: Flashcards de révision
+    type: collection
+    path: contenus/flashcards
+    format: json
+    fields:
+      - name: title
+        label: Titre du jeu de flashcards
+        type: string
+        required: true
+      - name: niveau
+        label: Niveau
+        type: select
+        options:
+          values:
+            - Seconde
+            - Première
+      - name: chapitre
+        label: Chapitre associé
+        type: string
+      - name: visible
+        label: Afficher sur le site
+        type: boolean
+        default: false
+      - name: cartes
+        label: Cartes de révision
+        type: object
+        list: true
+        fields:
+          - name: recto
+            label: Recto - Question ou notion
+            type: text
+            required: true
+          - name: verso
+            label: Verso - Réponse ou définition
+            type: text
+            required: true
+          - name: illustration
+            label: Illustration facultative
+            type: image
 
   - name: annonces
     label: Informations et actualités
