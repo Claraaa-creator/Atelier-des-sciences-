@@ -49,10 +49,15 @@ content:
             - Structure et fonctionnement des agrosystèmes
             - Caractéristiques des sols et production de biomasse
             - Vers une gestion durable des agrosystèmes
-            - Une structure complexe, la cellule vivante
-            - Les cristaux, des édifices ordonnés
+            - "Une structure complexe : la cellule vivante"
+            - "Des édifices ordonnés : les cristaux"
+            - L'histoire de l'âge de la Terre
+            - La Terre dans l'Univers
+            - Le bilan thermique du corps humain
+            - "Une conversion biologique de l'énergie solaire : la photosynthèse"
             - Entendre la musique
-            - La photosynthèse
+            - Le rayonnement solaire
+            - Le bilan radiatif terrestre
       - name: categorie
         label: Type de ressource
         type: select
