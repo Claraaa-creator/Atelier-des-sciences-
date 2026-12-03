@@ -1,0 +1,17 @@
+{
+  "title": "Les cellules spécialisées ",
+  "niveau": "Seconde",
+  "chapitre": "L'organisme pluricellulaire ",
+  "visible": true,
+  "questions": [
+    {
+      "enonce": "Pourquoi les cellules d'un organisme pluricellulaire peuvent-elles assurer des fonctions différentes",
+      "reponse_a": "Elles possèdent toutes un ADN différent ",
+      "reponse_b": "Elles expriment des gènes différent ",
+      "reponse_c": "Elles possèdent toutes les mêmes organites en quantité identique ",
+      "reponse_d": "Elles ne possèdent pas toutes du matériel génétique ",
+      "correction": "B",
+      "explication": "Les cellules spécialisées d'un organisme possèdent généralement la même information génétique, mais n'expriment pas les mêmes gènes. Cela contribue à leur spécialisation et à leurs fonctions différentes."
+    }
+  ]
+}
