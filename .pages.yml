@@ -1,4 +1,5 @@
 
+
 media:
   input: ressources
   output: /Atelier-des-sciences-/ressources
@@ -69,7 +70,7 @@ content:
             - Activité
             - Correction
             - Culture scientifique
-        name: competence
+      - name: competence
         label: Compétence scientifique
         type: select
         options:
@@ -80,6 +81,9 @@ content:
             - Raisonner et argumenter
             - Communiquer
             - Travailler en autonomie
+      - name: description
+        label: Description
+        type: text
       - name: document
         label: Document à télécharger
         type: file
@@ -266,3 +270,4 @@ content:
       - name: body
         label: Message
         type: rich-text
+
