@@ -1,0 +1,14 @@
+---
+layout: null
+---
+[
+{%- assign entries = site.static_files | where_exp: 'f', "f.path contains '/contenus/'" -%}
+{%- assign first = true -%}
+{%- for f in entries -%}
+  {%- if f.extname == '.json' -%}
+    {%- unless first -%},{%- endunless -%}
+    {{ f.path | relative_url | jsonify }}
+    {%- assign first = false -%}
+  {%- endif -%}
+{%- endfor -%}
+]
